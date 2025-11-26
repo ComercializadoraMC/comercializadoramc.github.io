@@ -28,7 +28,7 @@ const finalizarBtn = document.getElementById('finalizar-pedido-btn');
 const menuItems = document.querySelectorAll('.menu-item');
 
 let carrito = [];
-const NUMERO_WHATSAPP = "7298232572"; // Tu número de WhatsApp
+const NUMERO_WHATSAPP = "7298233572"; // Tu número de WhatsApp
 
 // Función para renderizar los productos en el catálogo
 function renderizarProductos(categoriaSeleccionada = "Felpa") {
@@ -149,4 +149,5 @@ document.addEventListener('DOMContentLoaded', () => {
         menuItems[0].style.backgroundColor = '#e74c3c';
     }
     actualizarCarrito(); // Inicializa el carrito
+
 });
